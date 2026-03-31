@@ -1,0 +1,42 @@
+SQL> DECLARE
+  2  num1 NUMBER :=10;
+  3  num2 NUMBER :=20;
+  4  total NUMBER;
+  5  BEGIN
+  6  total :=num1 + num2;
+  7  DBMS_OUTPUT.PUT_LINE('the sum is: ' || total);
+  8  END;
+  9  /
+
+DECLARE
+    num NUMBER;
+BEGIN
+    -- Accept input from user
+    num := &num;
+
+    IF MOD(num, 2) = 0 THEN
+        DBMS_OUTPUT.PUT_LINE(num || ' is an Even number');
+    ELSE
+        DBMS_OUTPUT.PUT_LINE(num || ' is an Odd number');
+    END IF;
+END;
+/
+DECLARE
+    marks NUMBER;
+BEGIN
+    -- Accept input
+    marks := &marks;
+
+    IF marks >= 70 THEN
+        DBMS_OUTPUT.PUT_LINE('Grade A');
+    ELSIF marks >= 60 THEN
+        DBMS_OUTPUT.PUT_LINE('Grade B');
+    ELSIF marks >= 50 THEN
+        DBMS_OUTPUT.PUT_LINE('Grade C');
+    ELSIF marks >= 40 THEN
+        DBMS_OUTPUT.PUT_LINE('Grade D');
+    ELSE
+        DBMS_OUTPUT.PUT_LINE('FAIL');
+    END IF;
+END;
+/
